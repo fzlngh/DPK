@@ -201,19 +201,6 @@ const PROJECTS: Project[] = [
   },
   {
     index: "06",
-    category: "IoT & Accessibility",
-    title: "Tongkat Pintar IoT",
-    description:
-      "A smart cane companion with a web dashboard that detects holes and puddles in real time using MQTT, designed to help users navigate roads more safely.",
-    image: "/portofolio/projects/tongkat-pintar.svg",
-    tags: ["IoT", "MQTT", "Web Dashboard", "Accessibility"],
-    links: [
-      { label: "GitHub", href: "https://github.com/fzlngh/nodework" },
-      { label: "Live", href: "https://flood-safe-stick.vercel.app" },
-    ],
-  },
-  {
-    index: "07",
     category: "AI & Web Development",
     title: "Jagung Scanner",
     description:
