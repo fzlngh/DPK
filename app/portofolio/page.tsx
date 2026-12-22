@@ -45,7 +45,7 @@ const ABOUT_STATS = [
 type ExperienceItem = {
   period: string;
   title: string;
-  tag: "Award" | "Competition" | "Training" | "Training & Competition";
+  tag: "Award" | "Competition" | "Event" | "Training" | "Training & Competition";
   points: string[];
 };
 
@@ -62,7 +62,7 @@ const EXPERIENCE: ExperienceItem[] = [
   {
     period: "Dec 2026",
     title: "Part of GlitterJak at JSSE",
-    tag: "Competition",
+    tag: "Event",
     points: [
       "Represented GlitterJak at JSSE and brought our robotics project to the event.",
       "Collaborated with the team to present and demonstrate our robot to visitors and judges.",
@@ -1161,6 +1161,7 @@ function ExperienceList() {
     "All",
     "Award",
     "Competition",
+    "Event",
     "Training",
     "Training & Competition",
   ];
