@@ -51,15 +51,6 @@ type ExperienceItem = {
 
 const EXPERIENCE: ExperienceItem[] = [
   {
-    period: "Jul 2026 - Aug 2026",
-    title: "Training & Competition, Samsung Solve For Tomorrow",
-    tag: "Training & Competition",
-    points: [
-      "Completed a one month design thinking training program mentored by Samsung.",
-      "Built an IoT workout companion with an AI coaching assistant.",
-    ],
-  },
-  {
     period: "Nov 2026 - Dec 2026",
     title: "Best Technical, BINUS Robotics Cup 2026",
     tag: "Award",
@@ -84,6 +75,15 @@ const EXPERIENCE: ExperienceItem[] = [
     points: [
       "Developed a garden patrol robot named Grenvis as a programmer and wiring technician",
       "Built a fullstack web infrastructure for garden monitoring.",
+    ],
+  },
+  {
+    period: "Jul 2026 - Aug 2026",
+    title: "Training & Competition, Samsung Solve For Tomorrow",
+    tag: "Training & Competition",
+    points: [
+      "Completed a one month design thinking training program mentored by Samsung.",
+      "Built an IoT workout companion with an AI coaching assistant.",
     ],
   },
   {
