@@ -51,7 +51,7 @@ type ExperienceItem = {
 
 const EXPERIENCE: ExperienceItem[] = [
   {
-    period: "Jul 2026 - Present",
+    period: "Jul 2026 - Aug 2026",
     title: "Training & Competition, Samsung Solve For Tomorrow",
     tag: "Training & Competition",
     points: [
