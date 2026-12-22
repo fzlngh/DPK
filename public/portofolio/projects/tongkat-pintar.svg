@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="Tongkat Pintar IoT project preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1a3a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" fill="url(#bg)"/>
+  <circle cx="320" cy="40" r="80" fill="#60a5fa" opacity="0.14"/>
+  <g transform="translate(60 44)" fill="none" stroke="#bfdbfe" stroke-width="3.5" stroke-linecap="round">
+    <path d="M28 18v112l-8 20" stroke="#e0f2fe"/>
+    <circle cx="28" cy="18" r="14" fill="#3b82f6" stroke="#dbeafe"/>
+    <path d="M48 4c14 10 14 28 0 38M60 -8c24 18 24 54 0 72" stroke="#7dd3fc"/>
+    <path d="M22 120h28" stroke="#93c5fd"/>
+  </g>
+  <text x="180" y="112" fill="#eff6ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="700">TONGKAT PINTAR</text>
+  <text x="181" y="133" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.2">IOT · MQTT DASHBOARD</text>
+  <text x="181" y="151" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.2">HOLES &amp; PUDDLE DETECTION</text>
+</svg>

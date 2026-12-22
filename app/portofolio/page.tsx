@@ -60,6 +60,24 @@ const EXPERIENCE: ExperienceItem[] = [
     ],
   },
   {
+    period: "Nov 2026 - Dec 2026",
+    title: "Best Technical, BINUS Robotics Cup 2026",
+    tag: "Award",
+    points: [
+      "Received the Best Technical award at BINUS Robotics Cup 2026.",
+      "Built and presented our robotics project with the team during the competition.",
+    ],
+  },
+  {
+    period: "Dec 2026",
+    title: "Part of GlitterJak at JSSE",
+    tag: "Competition",
+    points: [
+      "Represented GlitterJak at JSSE and brought our robotics project to the event.",
+      "Collaborated with the team to present and demonstrate our robot to visitors and judges.",
+    ],
+  },
+  {
     period: "Aug 2026",
     title: "1st Place, Creative Robotic Senior High School Gebyar Merdeka GliterJak DKI Jakarta",
     tag: "Award",
@@ -131,7 +149,7 @@ const PROJECTS: Project[] = [
     category: "Project",
     title: "Atlet Guardian",
     description: "An IoT based PWA that serves as the companion software for an advanced fitness band. It features an integrated AI model that acts as a virtual coach, assisting users with personalized workouts tailored to their specific needs.",
-    image: "/portofolio/projects/athlet-guardian.jpg",
+    image: "/portofolio/projects/athlete-guardian.jpg",
     tags: ["Frontend", "Backend", "IoT", "Fullstack", "Engineering"],
     links: [{ label: "GitHub", href: "https://github.com/Vkzapple/Atlet-Guardian" }],
   },
@@ -141,7 +159,7 @@ const PROJECTS: Project[] = [
     title: "LUMINA",
     description:
       "A face-recognition-based food and beverage lunch management system, built for the ITechnoCup competition.",
-    image: "/portofolio/projects/lumina.jpg",
+    image: "/portofolio/projects/lumina.svg",
     tags: ["IoT", "Face Recognition", "Web Development"],
     links: [{ label: "GitHub", href: "https://github.com/fzlngh/Lumina" }],
   },
@@ -150,11 +168,62 @@ const PROJECTS: Project[] = [
     category: "Full-Stack Development",
     title: "TEMANAI",
     description: "A progressive web app (PWA) chatbot that you can install directly on your phone. The backend is powered by Go and the go-chi framework. The AI helps with simple tasks and runs on three separate engines that act as fallbacks for one another if one goes down.",
-    image: "/portofolio/projects/temanai.jpg",
+    image: "/portofolio/projects/temanai.svg",
     tags: ["Frontend", "Backend", "Go", "React", "PWA", "AI"],
     links: [
       { label: "Frontend", href: "https://github.com/fzlngh/frontend-temanAI" },
       { label: "Backend", href: "https://github.com/fzlngh/backend-temanAI" },
+      { label: "Live", href: "https://temanai-five.vercel.app" },
+    ],
+  },
+  {
+    index: "04",
+    category: "Full-Stack Commerce",
+    title: "Pajila Commerce",
+    description:
+      "An integrated commerce management system combining e-commerce, point of sale, inventory, and Xendit payments with Supabase authentication and role-based access for owners, cashiers, and customers.",
+    image: "/portofolio/projects/pajilmart.svg",
+    tags: ["Next.js", "TypeScript", "Supabase", "Xendit", "Tailwind CSS"],
+    links: [
+      { label: "GitHub", href: "https://github.com/fzlngh/pajilmart" },
+      { label: "Live", href: "https://pajilmart.vercel.app" },
+    ],
+  },
+  {
+    index: "05",
+    category: "Game Development",
+    title: "Pyropals",
+    description:
+      "A pixel-art adventure game built with Godot and GDScript, where Kata journeys through a burning forest to rescue animals while avoiding fire and obstacles.",
+    image: "/portofolio/projects/pyropals.svg",
+    tags: ["Godot", "GDScript", "Game Dev", "Pixel Art"],
+    links: [{ label: "GitHub", href: "https://github.com/fzlngh/pyropals" }],
+  },
+  {
+    index: "06",
+    category: "IoT & Accessibility",
+    title: "Tongkat Pintar IoT",
+    description:
+      "A smart cane companion with a web dashboard that detects holes and puddles in real time using MQTT, designed to help users navigate roads more safely.",
+    image: "/portofolio/projects/tongkat-pintar.svg",
+    tags: ["IoT", "MQTT", "Web Dashboard", "Accessibility"],
+    links: [
+      { label: "GitHub", href: "https://github.com/fzlngh/nodework" },
+      { label: "Live", href: "https://flood-safe-stick.vercel.app" },
+    ],
+  },
+  {
+    index: "07",
+    category: "AI & Web Development",
+    title: "Jagung Scanner",
+    description:
+      "A web app for scanning corn leaves to detect plant conditions, paired with a separate backend API for image analysis and prediction.",
+    image: "/portofolio/projects/jagung.svg",
+    tags: ["Next.js", "JavaScript", "API", "Machine Learning"],
+    links: [
+      { label: "Frontend", href: "https://github.com/fzlngh/frontend-jagung" },
+      { label: "Backend", href: "https://github.com/fzlngh/backend-jagung" },
+      { label: "Live", href: "https://jagung-predict.vercel.app" },
     ],
   },
 ];
@@ -171,7 +240,7 @@ const MARQUEE_ITEMS = [
   "Collaborative Robotic Operator",
   "UI/UX Design",
   "IoT Builder",
-  "5 Competition Placements",
+  "6 Competition Placements",
   "SMK Negeri 1 Jakarta · SIJA",
 ];
 
@@ -828,7 +897,7 @@ export default function PortfolioPage() {
                 <span className="text-xs font-semibold">Award-winning projects</span>
               </div>
               <span className="proof-divider hidden h-5 w-px sm:block" aria-hidden="true" />
-              <span className="text-xs">5 competition placements</span>
+              <span className="text-xs">6 competition placements</span>
             </div>
           </div>
 
@@ -932,6 +1001,7 @@ export default function PortfolioPage() {
               </div>
               <ul className="profile-highlights mt-7 grid gap-3 sm:grid-cols-2">
                 <li><span aria-hidden="true">✦</span> First place in creative robotics</li>
+                <li><span aria-hidden="true">✦</span> Best Technical at BINUS Robotics Cup 2026</li>
                 <li><span aria-hidden="true">✦</span> Third place in cloud computing</li>
                 <li><span aria-hidden="true">✦</span> SIJA four-year program</li>
                 <li><span aria-hidden="true">✦</span> Based in Depok, Indonesia</li>
@@ -1293,6 +1363,7 @@ function ProjectArtwork({ project }: { project: Project }) {
           src={project.image}
           alt={`${project.title} project preview`}
           fill
+          unoptimized
           sizes="(max-width: 639px) 100vw, 180px"
           className="object-cover"
           onError={() => setImageAvailable(false)}

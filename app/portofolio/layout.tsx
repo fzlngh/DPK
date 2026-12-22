@@ -5,7 +5,7 @@ const OG_IMAGE = "/portofolio/photo.jpg";
 
 const TITLE = "Dhiyaa Fazila Nugraha | Fullstack Developer & Collaborative Robotic Operator";
 const DESCRIPTION =
-  "Portfolio of Dhiyaa Fazila Nugraha, a vocational student at SMK Negeri 1 Jakarta majoring in Information Systems, Networking, and Applications (SIJA). Fullstack developer, collaborative robotic operator, and cloud engineer with award winning work in UI/UX design, IoT, cloud computing, and scientific research.";
+  "Portfolio of Dhiyaa Fazila Nugraha, a vocational student at SMK Negeri 1 Jakarta majoring in Information Systems, Networking, and Applications (SIJA). Fullstack developer, collaborative robotic operator, and cloud engineer with award winning work in UI/UX design, IoT, cloud computing, robotics, and scientific research.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,6 +25,8 @@ export const metadata: Metadata = {
     "fullstack developer",
     "cloud engineer",
     "collaborative robotic operator",
+    "BINUS Robotics Cup 2026 Best Technical",
+    "GlitterJak robotics",
     "UI UX designer Indonesia",
     "SMK Negeri 1 Jakarta",
     "SIJA",
